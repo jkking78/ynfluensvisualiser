@@ -1,0 +1,149 @@
+/* ==========================================================================
+   YNFLUENS WELLNESS & SPA — DESIGN TOKENS
+   Direction artistique : "Studio" — sobre, retenue, typographie système,
+   fonds blanc / gris clair alternés façon pages produit Apple. Un seul
+   accent utilisé avec parcimonie. Pas de dégradés, pas de glow, pas de
+   texture décorative : de l'espace, de la précision, de la lumière.
+   Typographie : système (-apple-system / SF Pro) avec Inter en repli web.
+   ========================================================================== */
+
+:root {
+  /* --- FONDS : BLANC / GRIS CLAIR ALTERNÉS --- */
+  --color-bg-main: #FFFFFF;
+  --color-bg-secondary: #F5F5F7;
+  --color-bg-surface: #FFFFFF;
+  --color-bg-card: #FFFFFF;
+  --color-bg-card-hover: #FBFBFD;
+  --color-bg-elevated: #FFFFFF;
+  --color-bg-deep: #1D1D1F;
+
+  --color-bg-light: #FFFFFF;
+  --color-bg-light-secondary: #F5F5F7;
+
+  /* --- TEXTES --- */
+  --color-text-primary: #1D1D1F;
+  --color-text-secondary: #6E6E73;
+  --color-text-muted: #86868B;
+  --color-text-inverse: #F5F5F7;
+  --color-text-on-gold: #FFFFFF;
+
+  /* --- ACCENT : cuivre discret, utilisé avec parcimonie --- */
+  --color-gold: #A85D33;
+  --color-gold-light: #C97D50;
+  --color-gold-pale: #F4E7DD;
+  --color-gold-dark: #7A3F1F;
+  --color-gold-deep: #5C2E16;
+  --color-gold-muted: rgba(168, 93, 51, 0.08);
+  --color-gold-gradient: #A85D33;
+  --color-gold-glow: rgba(168, 93, 51, 0.18);
+  --color-gold-bar: #1D1D1F;
+
+  /* Accent secondaire neutre (repris pour compatibilité) */
+  --color-accent: #1D1D1F;
+  --color-accent-hover: #3A3A3C;
+  --color-accent-dark: #000000;
+  --color-forest: #1D1D1F;
+  --color-forest-light: #6E6E73;
+  --color-forest-pale: #F5F5F7;
+
+  --color-ochre: #A85D33;
+  --color-ochre-light: #C97D50;
+
+  /* --- FEEDBACK & STATUTS --- */
+  --color-success: #1C8A4B;
+  --color-success-glow: rgba(28, 138, 75, 0.16);
+  --color-error: #D5342B;
+  --color-warning: #B7791F;
+  --color-info: #0071E3;
+
+  /* --- MATIÈRE : surfaces plates, verre neutre discret pour la nav --- */
+  --glass-bg: rgba(255, 255, 255, 0.8);
+  --glass-bg-subtle: rgba(29, 29, 31, 0.03);
+  --glass-border: rgba(29, 29, 31, 0.08);
+  --glass-border-hover: rgba(29, 29, 31, 0.16);
+  --glass-blur: blur(0px);
+  --glass-blur-heavy: blur(20px);
+  --hairline: rgba(29, 29, 31, 0.1);
+  --hairline-gold: rgba(29, 29, 31, 0.14);
+
+  /* --- OMBRES : très douces, quasi imperceptibles --- */
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.10);
+  --shadow-luxury: 0 24px 64px rgba(0, 0, 0, 0.10);
+  --shadow-subtle: 0 2px 10px rgba(0, 0, 0, 0.04);
+  --shadow-gold: 0 8px 22px rgba(29, 29, 31, 0.18);
+  --shadow-gold-hover: 0 12px 28px rgba(29, 29, 31, 0.24);
+  --shadow-ring-gold: 0 0 0 1px rgba(29, 29, 31, 0.12);
+
+  /* --- TYPOGRAPHIE --- */
+  --font-primary: -apple-system, BlinkMacSystemFont, 'Inter', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif;
+  --font-heading: -apple-system, BlinkMacSystemFont, 'Inter', 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif;
+  --font-accent: var(--font-heading);
+  --font-caps: var(--font-primary);
+  --font-signature: var(--font-primary);
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1.0625rem;
+  --font-size-md: 1.1875rem;
+  --font-size-lg: 1.375rem;
+  --font-size-xl: 1.625rem;
+  --font-size-2xl: 2.125rem;
+  --font-size-3xl: 2.75rem;
+  --font-size-4xl: 3.75rem;
+  --font-size-5xl: 5rem;
+
+  --font-weight-light: 400;
+  --font-weight-normal: 500;
+  --font-weight-medium: 600;
+  --font-weight-semibold: 700;
+  --font-weight-bold: 800;
+
+  --line-height-tight: 1.07;
+  --line-height-snug: 1.3;
+  --line-height-relaxed: 1.6;
+  --letter-spacing-wide: 0.01em;
+  --letter-spacing-widest: 0.04em;
+
+  /* --- ESPACEMENTS --- */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4.5rem;
+  --space-4xl: 7rem;
+
+  /* --- RAYONS : continus, généreux, jamais anguleux --- */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+  --radius-full: 9999px;
+  --radius-blob: 50%;
+
+  /* --- TRANSITIONS --- */
+  --transition-instant: 0.15s ease;
+  --transition-fast: 0.3s cubic-bezier(0.28, 0.11, 0.32, 1);
+  --transition-normal: 0.4s cubic-bezier(0.28, 0.11, 0.32, 1);
+  --transition-smooth: 0.5s cubic-bezier(0.28, 0.11, 0.32, 1);
+  --transition-slow: 0.7s cubic-bezier(0.28, 0.11, 0.32, 1);
+  --transition-bounce: 0.5s cubic-bezier(0.28, 0.11, 0.32, 1);
+
+  /* --- LAYOUT --- */
+  --container-max-width: 1200px;
+  --container-padding: clamp(1.25rem, 5vw, 3rem);
+  --header-height: 52px;
+  --header-height-scrolled: 44px;
+  --z-sticky: 100;
+  --z-header: 1000;
+  --z-modal: 2000;
+  --z-spotlight: 10;
+  --z-floating: 1500;
+  --z-toast: 3000;
+}
